@@ -1,0 +1,62 @@
+body {
+  background-color: #f8f1ff;
+  font-family: Arial, sans-serif;
+  color: #2b2340;
+  margin: 0;
+  padding: 40px;
+}
+
+h1 {
+  color: #7b3ff2;
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #d66ba0;
+  font-size: 26px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  margin: 25px auto;
+  border-radius: 15px;
+  max-width: 850px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.interests-card {
+  background-color: #fff6cc;
+}
+
+.goals-card {
+  background-color: #dff7f0;
+}
+
+.image-card {
+  background-color: #ffe6ef;
+  text-align: center;
+}
+
+img {
+  width: 300px;
+  border-radius: 15px;
+}
+
+a {
+  color: #7b3ff2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #c2185b;
+  text-decoration: underline;
+}
